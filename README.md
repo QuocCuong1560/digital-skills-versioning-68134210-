@@ -15,3 +15,4 @@ Lưu ý theo ngôn ngữ
 • C# / Go / Rust: struct có quy tắc riêng về kiểu giá trị, bộ nhớ hoặc cách gắn hành vi, nên không đồng nhất 100% với C.
 Nếu muốn xem sâu hơn, bạn có thể tham khảo bài hướng dẫn Struct trong C/C++ trên VietJack hoặc bài phân tích bản chất struct trên Dạy Nhau Học.
 Cho mình biết ngôn ngữ lập trình bạn đang học hoặc làm việc (C, C++, C#, Go, Rust...) để mình giải thích cú pháp, cấp phát bộ nhớ và ví dụ thực tế đúng chuẩn nhất.
+Đây là dự án  mới
